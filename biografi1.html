@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biografi Mohammad Yamin</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url("https://i.imgur.com/uM0vHgS.png");
+      background-size: 350px;
+      background-color: #ffffff;
+      color: #333;
+    }
+
+    nav {
+      background: linear-gradient(to right, #ff0000, #b30000);
+      padding: 12px 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+    }
+    nav ul li { margin: 0 15px; }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #ffecec;
+      text-shadow: 0 0 3px #fff;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    .bio-card {
+      background: rgba(255, 255, 255, 0.92);
+      padding: 35px;
+      border-radius: 16px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+      border-top: 8px solid #ff0000;
+      border-bottom: 8px solid #b30000;
+      text-align: center;
+      position: relative;
+    }
+
+    .photo-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    /* RED GLOW AROUND PHOTO */
+    .bio-photo {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 4px solid white;
+      box-shadow: 0 0 18px rgba(255,0,0,0.5), 0 0 25px rgba(255,255,255,0.4);
+    }
+
+    h1 {
+      color: #b30000;
+      margin-top: 10px;
+    }
+    h2 {
+      color: #555;
+      font-weight: 400;
+      margin-bottom: 25px;
+    }
+    .text-box {
+      text-align: left;
+      margin-top: 20px;
+    }
+    h3 {
+      color: #b30000;
+      margin-bottom: 5px;
+      border-left: 6px solid #ff0000;
+      padding-left: 10px;
+    }
+    ul li { margin-bottom: 6px; }
+
+    footer {
+      background: #b30000;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 600px) {
+      .bio-card { padding: 20px; }
+      .bio-photo { width: 170px; height: 170px; }
+    }
+  </style>
+
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biografi1.html" class="active">Mohammad Yamin</a></li>
+        <li><a href="biografi2.html">Wage Rudolf Supratman</a></li>
+        <li><a href="biografi3.html">Soegondo Djojopoespito</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="bio-card">
+
+      <div class="photo-wrapper">
+        <img src="Mohammad Yamin.jpeg" alt="Foto Mohammad Yamin" class="bio-photo">
+      </div>
+
+      <h1>Mohammad Yamin</h1>
+      <h2>Tokoh Perumus Sumpah Pemuda</h2>
+
+      <div class="text-box">
+
+        <h3>Latar Belakang</h3>
+        <p>
+          Mohammad Yamin lahir pada 23 Agustus 1903 di Talawi, Sawahlunto, Sumatra Barat. 
+          Ia dikenal sebagai sastrawan, sejarawan, politikus, serta tokoh pergerakan nasional Indonesia.
+        </p>
+
+        <h3>Kontribusi</h3>
+        <p>
+          Yamin merupakan salah satu tokoh penting dalam Kongres Pemuda II tahun 1928, tempat
+          lahirnya Sumpah Pemuda. Ia memberikan gagasan persatuan bangsa dan mendorong penggunaan
+          Bahasa Indonesia sebagai bahasa persatuan.
+        </p>
+
+        <h3>Fakta Menarik</h3>
+        <ul>
+          <li>Penulis karya sastra terkenal seperti “Tanah Air” dan “Tumpah Darahku”.</li>
+          <li>Dikenal dengan kemampuan retorika yang sangat kuat.</li>
+          <li>Ikut terlibat dalam penyusunan konstitusi Indonesia setelah kemerdekaan.</li>
+        </ul>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Website Sumpah Pemuda | Dibuat oleh Samuel & Nathan</p>
+  </footer>
+
+</body>
+</html>
